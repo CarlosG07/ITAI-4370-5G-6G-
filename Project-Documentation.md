@@ -160,6 +160,22 @@ and ethical AI.
 
 [View Capstone Portfolio](Capstone_4370.pdf)
 
+## Source Code and Reproducibility
+
+The following original Google Colab notebooks provide
+supporting evidence of my practical Python programming,
+machine learning implementation, data analysis,
+visualization, and model optimization.
+
+- [Laboratory 3 – Network Traffic Prediction](Laboratory3_ITAI4370.ipynb)
+- [Laboratory 4 – Linear Regression](Lab4_ITAI4370.ipynb)
+- [Laboratory 5 – Edge AI and Model Optimization](Lab05_4370.ipynb)
+
+These notebooks complement the laboratory results and
+provide additional insight into the methodologies,
+implementation, and technical skills developed
+throughout the course.
+
 ## Conclusion
 
 These practical exercises demonstrate my progression
