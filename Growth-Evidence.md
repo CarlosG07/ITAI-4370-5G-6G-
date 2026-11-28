@@ -1,4 +1,3 @@
-
 # Growth Evidence
 
 ## ITAI 4370 – Learning and Professional Development
