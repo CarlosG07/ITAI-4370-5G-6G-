@@ -3,13 +3,13 @@
 
 ### 1. Selected Works – Laboratory Exercises
 
-| Lab | Topic | Evidence |
-| --- | --- | --- |
-| Lab 01 | Digital Communication Systems | [View Lab](L01_4370.pdf) |
-| Lab 02 | Free-Space Path Loss Simulation | [View Lab](L02_4370.pdf) |
-| Lab 03 | AI-Based Network Traffic Prediction | [View Lab](L03_4370.jpg) |
-| Lab 04 | Linear Regression and Traffic Prediction | [View Lab](L04_4370.pdf) |
-| Lab 05 | Edge AI and Model Optimization | [View Lab](L05_4370.pdf) |
+| Lab | Topic | Evidence | Source Code |
+| --- | --- | --- | --- |
+| Lab 01 | Digital Communication Systems | [View Lab](L01_4370.pdf) | N/A |
+| Lab 02 | Free-Space Path Loss Simulation | [View Lab](L02_4370.pdf) | — |
+| Lab 03 | AI-Based Network Traffic Prediction | [View Lab](L03_4370.jpg) | [View Notebook](Laboratory3_ITAI4370.ipynb) |
+| Lab 04 | Linear Regression and Traffic Prediction | [View Lab](L04_4370.pdf) | [View Notebook](Lab4_ITAI4370.ipynb) |
+| Lab 05 | Edge AI and Model Optimization | [View Lab](L05_4370.pdf) | [View Notebook](Lab05_4370.ipynb) |
 
 ### 2. Assessment Artifacts
 
