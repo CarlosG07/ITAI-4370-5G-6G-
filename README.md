@@ -32,8 +32,15 @@ emerging telecommunications technologies.
 
 ### 4. Reflective Essays
 
-- Evolution of My Understanding of Telecommunications
-- Applying Artificial Intelligence to Telecommunications
+These reflective essays document my personal learning
+journey, academic development, practical experiences,
+technical competencies, and future professional goals
+throughout ITAI 4370.
+
+- Reflection 1: Evolution of My Understanding of Telecommunications
+- Reflection 2: Applying Artificial Intelligence to Telecommunications
+
+[View Course Reflective Essays](Reflective_Essay_4370.pdf)
 
 ### 5. Project Documentation
 
