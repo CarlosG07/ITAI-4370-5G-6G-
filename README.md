@@ -44,16 +44,19 @@ throughout ITAI 4370.
 
 ### 5. Project Documentation
 
-- Wireless Signal Propagation Simulation
-- AI-Based Network Traffic Prediction
-- Linear Regression and Feature Engineering
-- Edge AI and Model Compression
+Detailed documentation of my practical work, including
+problem statements, methodologies, tools, results,
+interpretations, and learning outcomes.
+
+[View Project Documentation](Project-Documentation.md)
 
 ### 6. Growth Evidence
 
-My learning progression demonstrates the transition
-from foundational telecommunications concepts to
-advanced AI applications in 5G/6G and O-RAN networks.
+Evidence of my progression from foundational
+telecommunications concepts to advanced AI applications
+in 5G/6G and Open RAN networks.
+
+[View Growth Evidence](Growth-Evidence.md)
 
 ### 7. Learning Journal
 
