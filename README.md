@@ -1,39 +1,56 @@
 
-# ITAI 4370 – AI in 5G/6G Telecommunications
-
-*Course Learning Portfolio*
-
-## About This Portfolio
-
-This portfolio documents my learning journey throughout ITAI 4370, focusing on telecommunications, 5G/6G wireless networks, Open Radio Access Networks (O-RAN), and the integration of artificial intelligence into modern communication systems.
-
-The purpose of this portfolio is to demonstrate my academic development, technical competencies, practical experience, and understanding of emerging telecommunications technologies.
-
-It serves as a continuously evolving collection of learning activities, technical documentation, assignments, reflective essays, and practical AI applications.
-
-## Learning Objectives
-
-- Understand fundamental telecommunications concepts.
-- Explore the architecture and capabilities of 5G, 6G, and O-RAN.
-- Investigate AI and machine learning applications in telecommunications.
-- Develop practical problem-solving and analytical skills.
-- Explore intelligent network optimization and automation.
-- Understand resource allocation and predictive maintenance.
-- Investigate network security and sustainable network design.
-- Evaluate the future of AI-driven communication systems.
-
 ## Portfolio Contents
 
-| Section | Description |
-| --- | --- |
-| Selected Works | Technical notes, diagrams, labs, and mini-projects |
-| Reflective Essays | Personal learning experiences and critical reflections |
-| Project Documentation | Problem statements, methodologies, code, and results |
-| Assessment Artifacts | Quizzes, assignments, and case studies |
-| Growth Evidence | Progression from foundational to advanced competencies |
-| Learning Journal | Ongoing documentation of learning activities |
-| References | Academic and technical resources |
+### 1. Selected Works – Laboratory Exercises
 
-## Continuous Development
+| Lab | Topic | Evidence |
+| --- | --- | --- |
+| Lab 01 | Digital Communication Systems | [View Lab](L01_4370.pdf) |
+| Lab 02 | Free-Space Path Loss Simulation | [View Lab](L02_4370.pdf) |
+| Lab 03 | AI-Based Network Traffic Prediction | [View Lab](L03_4370.jpg) |
+| Lab 04 | Linear Regression and Traffic Prediction | [View Lab](L04_4370.pdf) |
+| Lab 05 | Edge AI and Model Optimization | [View Lab](L05_4370.pdf) |
 
-This portfolio is regularly updated to reflect my learning progress, technical achievements, practical experiences, and professional development throughout ITAI 4370.
+### 2. Assessment Artifacts
+
+| Assessment | Topic | Evidence |
+| --- | --- | --- |
+| Assignment 01 | Telecommunications Fundamentals | [View Assignment](A01_4370.pdf) |
+| Assignment 02 | 5G Architecture and AI Integration | [View Assignment](A02_4370.pdf) |
+| Assignment 03 | Open RAN and Intelligent Networks | [View Assignment](A03_4370.pdf) |
+| Assignment 04 | Ethical AI and Responsible Development | [View Assignment](A04_4370.pdf) |
+| Midterm | Multi-Route Network Traffic Prediction | [View Midterm](MT_4370.pdf) |
+
+### 3. Capstone Project
+
+My final capstone documents my learning journey
+across all 13 course modules, including technical
+concepts, learning outcomes, reflections, and
+emerging telecommunications technologies.
+
+[View Final Capstone Portfolio](Capstone_4370.pdf)
+
+### 4. Reflective Essays
+
+- Evolution of My Understanding of Telecommunications
+- Applying Artificial Intelligence to Telecommunications
+
+### 5. Project Documentation
+
+- Wireless Signal Propagation Simulation
+- AI-Based Network Traffic Prediction
+- Linear Regression and Feature Engineering
+- Edge AI and Model Compression
+
+### 6. Growth Evidence
+
+My learning progression demonstrates the transition
+from foundational telecommunications concepts to
+advanced AI applications in 5G/6G and O-RAN networks.
+
+### 7. Learning Journal
+
+My capstone portfolio contains learning activities,
+key concepts, and reflections covering Modules 1–13.
+
+[View Learning Journey](Capstone_4370.pdf)
