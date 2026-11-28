@@ -1,4 +1,3 @@
-
 # Project Documentation
 
 ## ITAI 4370 – AI in 5G/6G Telecommunications
